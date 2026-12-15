@@ -49,25 +49,30 @@ Here, Player A chooses rock. The winning move for Player B is 'paper, as 'paper'
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-18T19:20:16.545Z  
+**Submitted:** 2026-12-15T13:21:32.134Z  
 
 ```java
 import java.io.*;
 import java.util.*;
+import java.text.*;
+import java.math.*;
+import java.util.regex.*;
 
 public class Solution {
+
     public static void main(String[] args) {
+        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
         Scanner sc = new Scanner(System.in);
         String M = sc.nextLine();
-        
-        if (M.equals("rock")) {
+        if(M.equals("rock")){
             System.out.println("Paper");
-        } else if (M.equals("paper")) {
+        }
+        else if(M.equals("paper")){
             System.out.println("Scissors");
-        } else if (M.equals("scissors")) {
+        }
+        else{
             System.out.println("Rock");
         }
-        
         sc.close();
     }
 }
