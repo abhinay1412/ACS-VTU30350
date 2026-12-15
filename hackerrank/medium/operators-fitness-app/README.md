@@ -59,12 +59,17 @@ Here, N = 3. The conversion of 3minutes will be 3 x 60 = 300 seconds. Hence, 180
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-19T02:36:41.711Z  
+**Submitted:** 2026-12-15T07:00:13.237Z  
 
 ```java
+import java.io.*;
 import java.util.*;
+import java.text.*;
+import java.math.*;
+import java.util.regex.*;
 
 public class Solution {
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int N = sc.nextInt();
