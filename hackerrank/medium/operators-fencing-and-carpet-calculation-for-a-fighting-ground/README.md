@@ -76,7 +76,7 @@ The required area of carpet is 450 sqm
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-18T16:49:34.095Z  
+**Submitted:** 2026-12-15T06:20:48.476Z  
 
 ```java
 import java.io.*;
@@ -88,12 +88,13 @@ import java.util.regex.*;
 public class Solution {
 
     public static void main(String[] args) {
-        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
         Scanner sc = new Scanner(System.in);
         int l = sc.nextInt();
         int b = sc.nextInt();
-        System.out.println("The required length is "+ 2*(l+b)+ " m");
-        System.out.println("The required area of carpet is "+ l*b+ " sqm");
+        int rl = 2*(l+b);
+        int cb = l*b;
+        System.out.println("The required length is " + rl+" m");
+        System.out.println("The required area of carpet is " + cb+" sqm");
     }
 }
 
