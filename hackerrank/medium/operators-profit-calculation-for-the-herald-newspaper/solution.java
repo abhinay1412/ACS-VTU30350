@@ -12,8 +12,9 @@ public class Solution {
         int a = sc.nextInt();
         int b = sc.nextInt();
         int c = sc.nextInt();
-        int totalcost = a*c+100;
-        int totalrevenue = a*b;
-        System.out.println(totalrevenue-totalcost);
+        int trev = a*b;
+        int tcst = (a*c)+100;
+        int p = trev-tcst;
+        System.out.println(p);
     }
 }
