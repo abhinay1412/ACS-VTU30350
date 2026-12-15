@@ -36,16 +36,16 @@ I need coffee too!!
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-18T15:04:18.133Z  
+**Submitted:** 2026-12-15T06:07:17.902Z  
 
 ```java
 import java.util.*;
 public class Solution{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
-        System.out.println("I need coffee too!!" );
-        System.out.println("I need coffee too!!" );
-        System.out.println("I need coffee too!!" );
+        System.out.println("I need coffee too!!");
+        System.out.println("I need coffee too!!");
+        System.out.println("I need coffee too!!");
     }
 }
 
