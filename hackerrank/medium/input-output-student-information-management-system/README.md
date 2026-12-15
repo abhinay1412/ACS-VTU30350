@@ -71,7 +71,7 @@ Grade: A
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-25T07:06:23.658Z  
+**Submitted:** 2026-12-15T06:33:42.161Z  
 
 ```java
 import java.util.*;
@@ -90,7 +90,7 @@ public class Solution {
         System.out.println("Age: " + age);
         System.out.printf("CGPA: %.2f\n", truncatedCgpa);
         System.out.println("Grade: " + grade);
-        sc.close();
+        
     }
 }
 
