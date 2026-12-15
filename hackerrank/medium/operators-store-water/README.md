@@ -67,7 +67,7 @@ Here, the given values are R = 7 and H = 9. The amount of water that can be stor
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-18T16:56:59.640Z  
+**Submitted:** 2026-12-15T07:05:02.121Z  
 
 ```java
 import java.io.*;
@@ -80,7 +80,7 @@ public class Solution {
 
     public static void main(String[] args) {
         /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
-        Scanner sc = new Scanner(System.in);
+        Scanner sc= new Scanner(System.in);
         int R = sc.nextInt();
         int H = sc.nextInt();
         System.out.println(Math.round(3.14*R*R*H));
