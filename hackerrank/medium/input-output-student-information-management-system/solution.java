@@ -14,6 +14,6 @@ public class Solution {
         System.out.println("Age: " + age);
         System.out.printf("CGPA: %.2f\n", truncatedCgpa);
         System.out.println("Grade: " + grade);
-        sc.close();
+        
     }
 }
