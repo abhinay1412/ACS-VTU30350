@@ -78,7 +78,7 @@ The output consists of a single integer which represents the profit obtained by 
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-19T02:43:38.120Z  
+**Submitted:** 2026-12-15T13:07:47.872Z  
 
 ```java
 import java.io.*;
@@ -95,9 +95,10 @@ public class Solution {
         int a = sc.nextInt();
         int b = sc.nextInt();
         int c = sc.nextInt();
-        int totalcost = a*c+100;
-        int totalrevenue = a*b;
-        System.out.println(totalrevenue-totalcost);
+        int trev = a*b;
+        int tcst = (a*c)+100;
+        int p = trev-tcst;
+        System.out.println(p);
     }
 }
 
